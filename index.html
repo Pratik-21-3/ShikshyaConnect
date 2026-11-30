@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShikshyaConnect — Teacher–Institute Staffing & Matching</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
+  
+</head>
+<body>
+
+  <!-- =====================================================
+       TOP NAVIGATION (public pages only)
+       ===================================================== -->
+  <header id="top-nav" class="top-nav">
+    <a href="#/" class="logo"><b>Shikshya<span>Connect</b></span></a>
+    <nav>
+      <span id="nav-guest">
+        <a href="brochure.html" class="btn">About Us</a>
+        <a href="#/login" class="btn">Log in</a>
+        <a href="#/join" class="btn primary">Join Shikshya Connect</a>
+      </span>
+      <a id="nav-user" href="#/app/profile" class="btn primary" hidden>Dashboard</a>
+    </nav>
+  </header>
+
+    <!-- =====================================================
+       Switch Language Section
+       ===================================================== -->
+       <div class="language-switch" role="group" aria-label="Choose language">
+  <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">
+    EN
+  </button>
+  <span aria-hidden="true">|</span>
+  <button type="button" class="lang-btn" data-lang="ne" aria-pressed="false">
+    नेपाली
+  </button>
+</div>
+
+
+
+  <!-- =====================================================
+       PAGE 1: LANDING
+       ===================================================== -->
+  <section id="page-landing" class="page">
+
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Nepal · Teacher–institute platform</p>
+        <h1>Connecting <em>teachers</em> and institutes in one place.</h1>
+        <p class="hero-text">
+          ShikshyaConnect is a staffing and matching platform — not just a job portal.
+          Build a profile, discover the right fit, and manage offers and engagements
+          without chasing scattered vacancy posts.
+        </p>
+        <a href="#/join" class="btn primary">Join Shikshya Connect</a>
+        <a href="#how" class="btn outline">How it works</a>
+      </div>
+      <div class="hero-card">
+        <p class="quote">Matching supports discovery. Teachers and institutes always make the final decision.</p>
+        <small>Profile-based faculty matching</small>
+      </div>
+    </div>
+
+    <div id="how" class="block">
+      <p class="eyebrow dark">How it works</p>
+      <h2>From registration to engagement</h2>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Register</h3><p>Create an account and choose Teacher or Institute.</p></div>
+        <div class="step"><b>2</b><h3>Build profile</h3><p>Add qualifications, subjects, experience or institute requirements.</p></div>
+        <div class="step"><b>3</b><h3>Search</h3><p>Discover teachers, institutes and opportunities.</p></div>
+        <div class="step"><b>4</b><h3>Match</h3><p>See profile-based matches ranked by fit.</p></div>
+        <div class="step"><b>5</b><h3>Engage</h3><p>Send, accept or reject offers and track every engagement.</p></div>
+      </div>
+    </div>
+
+    <div class="block light">
+      <p class="eyebrow dark">Why ShikshyaConnect</p>
+      <h2>Everything recruitment needs, in one place</h2>
+      <div class="cols">
+        <div class="card"><h3>Detailed profiles</h3><p class="muted">Qualifications, subjects, experience, skills and CV for teachers. Courses, location and requirements for institutes.</p></div>
+        <div class="card"><h3>Search & discovery</h3><p class="muted">Teachers find opportunities and institutes. Institutes search teachers by subject, location and experience.</p></div>
+        <div class="card"><h3>Faculty matching</h3><p class="muted">Teacher profiles are compared with institute requirements to show relevant matches.</p></div>
+        <div class="card"><h3>Engagement management</h3><p class="muted">Offers, invitations and statuses — Confirmed, Upcoming, Ongoing, Completed — with history.</p></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <p class="eyebrow dark">Two roles</p>
+      <h2>Built for both sides</h2>
+      <div class="cols">
+        <div class="card">
+          <h3>I'm a teacher</h3>
+          <p class="muted">Show your qualifications and find institutes that need your subjects.</p>
+          <a href="#/join" class="btn primary">Join as a teacher</a>
+        </div>
+        <div class="card">
+          <h3>I represent an institute</h3>
+          <p class="muted">Define faculty requirements and find suitable teachers.</p>
+          <a href="#/join" class="btn primary">Join as an institute</a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       PAGE 2: JOIN (registration — basic account info only)
+       ===================================================== -->
+  <section id="page-join" class="page" hidden>
+    <div class="auth-box">
+      <h1>Join Shikshya Connect</h1>
+      <p class="muted">Basic account details only. You'll complete your professional profile next.</p>
+
+      <p id="join-error" class="error" hidden></p>
+
+      <form id="join-form" class="card">
+        <p class="label">I am a…</p>
+        <div class="role-choice">
+          <label class="chip"><input type="radio" name="role" value="teacher" checked><span>Teacher</span></label>
+          <label class="chip"><input type="radio" name="role" value="institute"><span>Institute</span></label>
+        </div>
+
+        <label class="field"><span>Email</span><input type="email" name="email" required></label>
+        <label class="field"><span>Password (at least 6 characters)</span><input type="password" name="password" minlength="6" required></label>
+        <label class="field"><span>Confirm password</span><input type="password" name="confirm" required></label>
+
+        <button class="btn primary full">Create account</button>
+      </form>
+
+      <p class="muted">Already registered? <a href="#/login" class="link">Log in</a></p>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PAGE 3: LOGIN
+       ===================================================== -->
+  <section id="page-login" class="page" hidden>
+    <div class="auth-box">
+      <h1>Log in</h1>
+
+      <p id="login-error" class="error" hidden></p>
+
+      <form id="login-form" class="card">
+        <label class="field"><span>Email</span><input type="email" name="email" required></label>
+        <label class="field"><span>Password</span><input type="password" name="password" required></label>
+        <button class="btn primary full">Log in</button>
+      </form>
+
+      <p class="muted">New here? <a href="#/join" class="link">Join Shikshya Connect</a></p>
+      <p class="muted">
+        Demo accounts (password <b>demo1234</b>):<br>
+        sita@demo.np (teacher) · himalaya@demo.np (institute)
+      </p>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PAGE 4: DASHBOARD (after login)
+       ===================================================== -->
+  <div id="page-app" class="page app-layout" hidden>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <a href="#/" class="logo">Shikshya<span>Connect</span></a>
+      <div class="user-box">
+        <p id="user-name"></p>
+        <small id="user-role"></small>
+      </div>
+
+      <nav id="side-nav">
+        <a href="#/app/profile" data-section="profile">My Profile</a>
+        <a href="#/app/build" data-section="build">Build Profile</a>
+        <a href="#/app/find" data-section="find" id="nav-find">Find Opportunities</a>
+        <a href="#/app/matches" data-section="matches">Find Matches</a>
+        <a href="#/app/engagements" data-section="engagements">My Engagements <b id="offer-badge" class="badge-dot" hidden></b></a>
+      </nav>
+
+      <button id="logout-btn" class="btn outline light">Log out</button>
+    </aside>
+
+    <!-- Main content -->
+    <main class="content">
+
+      <!-- ---------- My Profile ---------- -->
+      <section id="section-profile" class="section" hidden>
+        <h1>My Profile</h1>
+        <div class="card">
+          <div class="between">
+            <div>
+              <b id="complete-percent"></b>
+              <p id="complete-email" class="muted"></p>
+            </div>
+            <a href="#/app/build" class="btn primary">Edit profile</a>
+          </div>
+          <div class="bar"><i id="complete-bar"></i></div>
+        </div>
+        <div class="card">
+          <dl id="profile-details" class="details"></dl>
+        </div>
+      </section>
+
+      <!-- ---------- Build Profile ---------- -->
+      <section id="section-build" class="section" hidden>
+        <h1>Build Profile</h1>
+
+        <!-- Teacher form -->
+        <form id="teacher-form" class="card" hidden>
+          <div class="grid-2">
+            <label class="field"><span>Full name</span><input name="name" required></label>
+            <label class="field"><span>Phone</span><input name="phone" type="tel"></label>
+            <label class="field"><span>Highest qualification</span><select name="qualification" data-options="qualifications" data-blank="Select…"></select></label>
+            <label class="field"><span>Years of experience</span><input name="experience" type="number" min="0" max="50"></label>
+            <label class="field"><span>Preferred location</span><select name="location" data-options="locations" data-blank="Select…"></select></label>
+            <label class="field"><span>Skills (comma separated)</span><input name="skills"></label>
+          </div>
+
+          <p class="label">Subjects taught</p>
+          <div id="subject-chips" class="chips"></div>
+
+          <label class="field">
+            <span>CV / Resume (PDF or DOC)</span>
+            <input name="cv" type="file" accept=".pdf,.doc,.docx">
+            <small id="cv-current" class="muted"></small>
+          </label>
+
+          <label class="field"><span>About & teaching preferences</span><textarea name="bio" rows="3"></textarea></label>
+
+          <button class="btn primary">Save profile</button>
+        </form>
+
+        <!-- Institute form -->
+        <form id="institute-form" class="card" hidden>
+          <div class="grid-2">
+            <label class="field"><span>Institute name</span><input name="name" required></label>
+            <label class="field"><span>Institute type</span><select name="type" data-options="instituteTypes" data-blank="Select…"></select></label>
+            <label class="field"><span>Location</span><select name="location" data-options="locations" data-blank="Select…"></select></label>
+            <label class="field"><span>Telephone</span><input name="phone" type="tel"></label>
+          </div>
+          <label class="field"><span>Courses offered</span><input name="courses"></label>
+          <label class="field"><span>Subjects / departments</span><input name="departments"></label>
+          <label class="field"><span>Faculty information</span><textarea name="faculty" rows="2"></textarea></label>
+          <button class="btn primary">Save profile</button>
+        </form>
+
+        <!-- Teaching requirements (institutes only) -->
+        <div id="requirements-area" hidden>
+          <h2>Teaching requirements</h2>
+
+          <form id="requirement-form" class="card">
+            <div class="grid-2">
+              <label class="field"><span>Subject</span><select name="subject" data-options="subjects"></select></label>
+              <label class="field"><span>Minimum qualification</span><select name="qualification" data-options="qualifications" data-default="Bachelor"></select></label>
+              <label class="field"><span>Minimum experience (years)</span><input name="experience" type="number" min="0" max="50" value="0"></label>
+              <label class="field"><span>Location</span><select name="location" data-options="locationsAny"></select></label>
+            </div>
+            <label class="field"><span>Required skills (comma separated)</span><input name="skills"></label>
+            <button class="btn primary">Add requirement</button>
+          </form>
+
+          <div id="requirement-list"></div>
+        </div>
+      </section>
+
+      <!-- ---------- Find Opportunities / Find Teachers ---------- -->
+      <section id="section-find" class="section" hidden>
+        <h1 id="find-title"></h1>
+
+        <div id="find-tabs" class="tabs" hidden>
+          <button data-action="find-tab" data-tab="opportunities">Opportunities</button>
+          <button data-action="find-tab" data-tab="institutes">Institutes</button>
+        </div>
+
+        <div id="filters" class="filters">
+          <label class="field"><span>Search</span><input id="filter-q" placeholder="Name, subject, skill…"></label>
+          <label class="field"><span>Subject</span><select id="filter-subject" data-options="subjects" data-blank="All"></select></label>
+          <label class="field"><span>Location</span><select id="filter-location" data-options="locations" data-blank="All"></select></label>
+          <label id="filter-exp-wrap" class="field"><span>Min. experience</span><input id="filter-exp" type="number" min="0"></label>
+        </div>
+
+        <div id="find-results"></div>
+      </section>
+
+      <!-- ---------- Find Matches ---------- -->
+      <section id="section-matches" class="section" hidden>
+        <h1>Find Matches</h1>
+        <p class="muted">Ranked by subject, qualification, experience, location and skills. You make the final decision.</p>
+        <div id="match-results"></div>
+      </section>
+
+      <!-- ---------- My Engagements ---------- -->
+      <section id="section-engagements" class="section" hidden>
+        <h1>My Engagements</h1>
+
+        <div id="engagement-tabs" class="tabs">
+          <button data-action="engagement-tab" data-tab="offers">Offers & Invitations <span id="count-offers"></span></button>
+          <button data-action="engagement-tab" data-tab="active">Current & Upcoming <span id="count-active"></span></button>
+          <button data-action="engagement-tab" data-tab="history">History <span id="count-history"></span></button>
+        </div>
+
+        <p id="engagement-note" class="muted"></p>
+        <div id="engagement-list"></div>
+      </section>
+
+    </main>
+  </div>
+
+
+  <!-- =====================================================
+       FOOTER (public pages only)
+       ===================================================== -->
+  <footer id="site-footer" class="footer">
+    <span>ShikshyaConnect · Nepal</span>
+    <span>Teacher–institute staffing & matching platform</span>
+  </footer>
+
+
+  <!-- =====================================================
+       OFFER POPUP (institute sends an offer to a teacher)
+       ===================================================== -->
+  <div id="offer-modal" class="modal" data-action="close-modal" hidden>
+    <form id="offer-form" class="modal-box">
+      <h2 id="offer-title">Send offer</h2>
+      <input type="hidden" id="offer-teacher">
+
+      <label class="field">
+        <span>For requirement</span>
+        <select id="offer-requirement"></select>
+      </label>
+      <label class="field">
+        <span>Message (optional)</span>
+        <textarea id="offer-message" rows="3"></textarea>
+      </label>
+
+      <button class="btn primary">Send offer</button>
+      <button type="button" class="btn outline" data-action="close-modal">Cancel</button>
+    </form>
+  </div>
+
+  <!-- Small message that appears at the bottom of the screen -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
