@@ -110,9 +110,8 @@ em { color: var(--sky); }
 .lang-btn:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
 
 .logo {
-  font: 500 14px monospace;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font: 700 20px/1.2 var(--font-body);
+  letter-spacing: -0.04em;
 }
 .logo span { color: var(--sky); }
 
